@@ -1,6 +1,7 @@
 Welcome to the lottery-new-year wiki!
 该抽奖系统包含了微信互动抽奖和券号抽奖；
 抽奖界面由H5实现效果，微信互动的显示采用flex开发并在屏幕上弹幕显示。
+flex弹幕软件源代码在danmu-flex-src目录当中，danmu.air文件是编译好的包
 
 
 服务端采用NODEJS+express编写，依赖memcached、imageMagick；弹幕显示支持头像显示，头像在node服务器端会缓存到node服务器，在年会现场可以节约外部带宽的压力。
